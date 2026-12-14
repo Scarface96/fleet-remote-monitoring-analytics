@@ -16,7 +16,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
 import pandas as pd  # noqa: E402
 
-from . import cleaning, db, early_warning  # noqa: E402
+from . import cleaning, dashboard, db, early_warning  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[2]
 COLOURS = ["#2a6f97", "#e07a5f", "#81b29a", "#f2cc8f", "#6d597a", "#a5a58d"]
@@ -93,6 +93,17 @@ def chart_example(scored: pd.DataFrame, fail_eval: pd.DataFrame, path: Path):
     ax.spines[["top", "right"]].set_visible(False)
     fig.autofmt_xdate()
     _save(fig, path)
+    return pd.DataFrame({
+        "ts": win["ts"].dt.strftime("%Y-%m-%d %H:%M"),
+        "machine_id": row["machine_id"],
+        "sensor": sensor,
+        "value": win[sensor].round(2),
+        "drift_score": win[f"z_{sensor}"].round(2),
+        "alert_at": alert_at.strftime("%Y-%m-%d %H:%M"),
+        "failed_at": row["failed_at"].strftime("%Y-%m-%d %H:%M"),
+        "component": row["component"],
+        "lead_hours": row["lead_hours"],
+    })
 
 
 def _img(path: Path) -> str:
@@ -197,6 +208,7 @@ def run(data_dir: Path, out_dir: Path) -> dict:
         "fleet_availability": round(float(fleet_avail), 4),
         "site_availability": {k: round(float(v), 4) for k, v in site_avail.items()},
         "failures_per_1000h_by_site": {k: round(float(v), 2) for k, v in by_site["fail_per_1000h"].items()},
+        "failures_per_1000h_fleet": round(float(by_site["failures"].sum() / by_site["running"].sum() * 1000), 2),
         "early_warning": ew,
         "share_of_breakdown_hours_with_12h_warning": round(float(share_hours_warned), 4),
         "headlines": headlines,
@@ -207,7 +219,7 @@ def run(data_dir: Path, out_dir: Path) -> dict:
     chart_availability(site_type, figures[0])
     chart_pareto(pareto, figures[1])
     chart_catch_rate(fail_eval, figures[2])
-    chart_example(scored, fail_eval, figures[3])
+    example = chart_example(scored, fail_eval, figures[3])
 
     catch_by_component = (
         fail_eval.groupby("component")
@@ -227,7 +239,9 @@ def run(data_dir: Path, out_dir: Path) -> dict:
     for name, df in out_tables.items():
         df.to_csv(out_dir / (name.lower().replace(" ", "_") + ".csv"), index=False)
     alerts.to_csv(out_dir / "alerts.csv", index=False)
+    example.to_csv(out_dir / "example_alert.csv", index=False)
     (out_dir / "findings.json").write_text(json.dumps(findings, indent=2))
+    dashboard.build(out_dir, out_dir.parent / "docs")
     return findings
 
 

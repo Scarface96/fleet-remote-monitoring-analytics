@@ -12,6 +12,7 @@
     "Underground South": 8.11,
     "Underground West": 4.79
   },
+  "failures_per_1000h_fleet": 5.19,
   "early_warning": {
     "failures": 243,
     "failures_caught": 181,

@@ -4,6 +4,12 @@
 
 An end-to-end analysis of sensor telemetry from a fleet of 40 underground mining machines (loaders, haul trucks and drill rigs) across four sites, as a remote monitoring centre would see it.
 
+## Dashboard
+
+[![Fleet remote monitoring dashboard](docs/dashboard.svg)](docs/dashboard.svg)
+
+**[Open the interactive dashboard](https://scarface96.github.io/fleet-remote-monitoring-analytics/)** for hover tooltips and the data behind every chart. Both versions are built from `reports/` by `src/fleet_monitoring/dashboard.py` as plain SVG and HTML, with no charting library, so they open in any browser with nothing to install.
+
 ## Business question
 
 A remote monitoring team watches machine sensors from a central office. It has three questions:
@@ -69,10 +75,11 @@ pip install -e .
 
 python -m fleet_monitoring.generate_data   # rebuild data/ (optional, it is committed)
 python -m fleet_monitoring.pipeline        # writes reports/ and prints the findings
-pytest -q                                  # 13 tests
+python -m fleet_monitoring.dashboard       # rebuilds docs/ from reports/ (the pipeline also does this)
+pytest -q                                  # 16 tests
 ```
 
-Open `reports/report.html` in a browser for the full report.
+Open `docs/index.html` in a browser for the dashboard, or `reports/report.html` for the full report.
 
 ## Project structure
 
@@ -85,10 +92,13 @@ src/fleet_monitoring/
   cleaning.py             invalid values and short gaps
   early_warning.py        drift rule, alert grouping and evaluation
   pipeline.py             runs everything and writes the report
-tests/                    pytest tests for the generator, cleaning, rule and SQL
+  dashboard.py            builds the one-page dashboard in docs/
+  svgkit.py               small SVG chart kit used by the dashboard
+tests/                    pytest tests for the generator, cleaning, rule, SQL and dashboard
 reports/                  findings.json, CSV tables, charts and report.html
+docs/                     dashboard.svg and the interactive index.html
 ```
 
 ## Tools
 
-Python (pandas, NumPy, Matplotlib), SQL (SQLite with CTEs and window functions), pytest, GitHub Actions.
+Python (pandas, NumPy, Matplotlib, hand-built SVG dashboard), SQL (SQLite with CTEs and window functions), pytest, GitHub Actions.
