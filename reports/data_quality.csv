@@ -1,0 +1,6 @@
+sensor,invalid_readings_removed,missing_before_fill,missing_after_fill
+engine_temp_c,8,316,4
+hydraulic_pressure_bar,11,311,3
+vibration_mm_s,15,314,2
+oil_temp_c,6,342,1
+fuel_rate_lph,7,331,5

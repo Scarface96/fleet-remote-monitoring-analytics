@@ -1,0 +1,13 @@
+site,machine_type,machines,failures,availability,mtbf_hours,mttr_hours,repair_cost_zar
+East Pit,Face drill rig,3,11,0.968,330.6,18.8,682600.0
+East Pit,Haul truck,4,19,0.9604,252.6,18.0,989900.0
+East Pit,Underground loader,4,29,0.9452,162.3,16.3,2008400.0
+North Pit,Face drill rig,3,9,0.9717,401.7,20.3,722200.0
+North Pit,Haul truck,4,12,0.9714,403.2,20.6,678500.0
+North Pit,Underground loader,4,31,0.9347,151.5,18.2,1708700.0
+Underground South,Face drill rig,2,11,0.9664,217.3,13.2,593900.0
+Underground South,Haul truck,3,24,0.8987,140.4,27.4,1333900.0
+Underground South,Underground loader,4,47,0.8671,92.7,24.4,2936600.0
+Underground West,Face drill rig,2,9,0.9391,260.4,29.1,738600.0
+Underground West,Haul truck,3,14,0.9447,250.3,25.6,809500.0
+Underground West,Underground loader,4,27,0.9167,170.4,26.7,1872700.0

@@ -1,0 +1,11 @@
+machine_id,site,machine_type,commission_year,running_hours,down_hours,failures,repair_cost_zar,availability,utilisation,mtbf_hours,mttr_hours
+M016,Underground South,Underground loader,2022,1052,336,14,891700.0,0.8439,0.5793,75.1,24.0
+M004,Underground South,Underground loader,2019,1110,333,12,815900.0,0.847,0.6023,92.5,27.8
+M012,Underground South,Underground loader,2024,1060,314,13,820500.0,0.8541,0.5767,81.5,24.2
+M011,Underground West,Underground loader,2020,1112,244,5,625100.0,0.8875,0.578,222.4,48.8
+M024,Underground South,Haul truck,2024,1090,239,9,614900.0,0.8894,0.5674,121.1,26.6
+M028,Underground South,Haul truck,2023,1128,230,8,371100.0,0.8939,0.582,141.0,28.8
+M005,North Pit,Underground loader,2019,1126,224,12,710400.0,0.8963,0.5816,93.8,18.7
+M020,Underground South,Haul truck,2019,1152,188,7,347900.0,0.913,0.5842,164.6,26.9
+M014,East Pit,Underground loader,2022,1132,185,8,517700.0,0.914,0.5755,141.5,23.1
+M027,Underground West,Haul truck,2019,1129,179,6,437200.0,0.9168,0.5722,188.2,29.8

@@ -1,0 +1,35 @@
+{
+  "fleet_availability": 0.9385,
+  "site_availability": {
+    "Underground South": 0.8997,
+    "Underground West": 0.931,
+    "East Pit": 0.9569,
+    "North Pit": 0.9581
+  },
+  "failures_per_1000h_by_site": {
+    "East Pit": 4.49,
+    "North Pit": 3.95,
+    "Underground South": 8.11,
+    "Underground West": 4.79
+  },
+  "early_warning": {
+    "failures": 243,
+    "failures_caught": 181,
+    "catch_rate": 0.7449,
+    "alerts": 291,
+    "true_alerts": 197,
+    "precision": 0.677,
+    "median_lead_hours": 27.0
+  },
+  "share_of_breakdown_hours_with_12h_warning": 0.6518,
+  "headlines": [
+    "Fleet availability was 93.9%. Underground South was lowest at 90.0%, against 95.8% at North Pit.",
+    "Underground South broke down 8.1 times per 1,000 running hours, against a fleet average of 5.2, and underground repairs took 25 hours on average against 18 hours in the open pits.",
+    "Drivetrain and Hydraulics caused 73% of all breakdown hours. Drivetrain failures are fewer but take the longest to fix.",
+    "The early warning rule flagged 181 of 243 breakdowns (74%) in advance, with a median warning of 27 hours.",
+    "197 of 291 alerts (68%) were followed by a breakdown within 5 days, so most calls to site would be worth making.",
+    "Breakdowns with at least 12 hours of warning account for 65% of breakdown hours: the downtime a planned repair could shorten.",
+    "Electrical and tyre failures give no sensor warning: only 9 of 39 were flagged, and those by chance. They need inspections, not telemetry rules.",
+    "Machine M016 (Underground loader, Underground South) had the lowest availability at 84.4%."
+  ]
+}

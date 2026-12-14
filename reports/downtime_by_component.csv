@@ -1,0 +1,7 @@
+component,failures,downtime_hours,repair_cost_zar,downtime_share,cumulative_share
+Drivetrain,50,2253.0,7744100.0,0.4247,0.4247
+Hydraulics,75,1630.0,3787900.0,0.3073,0.732
+Engine cooling,52,684.0,1980100.0,0.1289,0.8609
+Lubrication,27,311.0,585000.0,0.0586,0.9195
+Electrical,23,245.0,441400.0,0.0462,0.9657
+Tyres,16,182.0,537000.0,0.0343,1.0

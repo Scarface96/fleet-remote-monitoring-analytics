@@ -1,0 +1,41 @@
+machine_id,site,machine_type,model,commission_year,engine_hours_at_start
+M001,North Pit,Underground loader,L-14,2015,43252
+M002,East Pit,Underground loader,L-14,2022,17624
+M003,Underground West,Underground loader,L-14,2021,21800
+M004,Underground South,Underground loader,L-14,2019,28581
+M005,North Pit,Underground loader,L-14,2019,26978
+M006,East Pit,Underground loader,L-14,2023,13728
+M007,Underground West,Underground loader,L-14,2015,45716
+M008,Underground South,Underground loader,L-14,2021,22570
+M009,North Pit,Underground loader,L-14,2017,39078
+M010,East Pit,Underground loader,L-14,2015,48642
+M011,Underground West,Underground loader,L-14,2020,26442
+M012,Underground South,Underground loader,L-14,2024,7910
+M013,North Pit,Underground loader,L-14,2022,16364
+M014,East Pit,Underground loader,L-14,2022,16692
+M015,Underground West,Underground loader,L-14,2022,16792
+M016,Underground South,Underground loader,L-14,2022,15340
+M017,North Pit,Haul truck,T-50,2020,25422
+M018,East Pit,Haul truck,T-50,2016,39230
+M019,Underground West,Haul truck,T-50,2023,13182
+M020,Underground South,Haul truck,T-50,2019,30422
+M021,North Pit,Haul truck,T-50,2020,27228
+M022,East Pit,Haul truck,T-50,2018,35160
+M023,Underground West,Haul truck,T-50,2016,40930
+M024,Underground South,Haul truck,T-50,2024,9148
+M025,North Pit,Haul truck,T-50,2022,16512
+M026,East Pit,Haul truck,T-50,2021,20300
+M027,Underground West,Haul truck,T-50,2019,31668
+M028,Underground South,Haul truck,T-50,2023,12288
+M029,North Pit,Haul truck,T-50,2020,23166
+M030,East Pit,Haul truck,T-50,2019,29225
+M031,North Pit,Face drill rig,D-2B,2019,31052
+M032,East Pit,Face drill rig,D-2B,2017,35559
+M033,Underground West,Face drill rig,D-2B,2015,45870
+M034,Underground South,Face drill rig,D-2B,2020,23418
+M035,North Pit,Face drill rig,D-2B,2023,13047
+M036,East Pit,Face drill rig,D-2B,2015,45980
+M037,Underground West,Face drill rig,D-2B,2023,12192
+M038,Underground South,Face drill rig,D-2B,2023,11943
+M039,North Pit,Face drill rig,D-2B,2017,38259
+M040,East Pit,Face drill rig,D-2B,2021,21675
